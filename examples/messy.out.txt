@@ -1,0 +1,5 @@
+4 row(s): 4 error(s), 0 warning(s)
+  WIDGET-A: error: tax-mismatch: lines.csv row 1: net 100.00 x rate 0.2 = 20.000, tax is 18.00
+  WIDGET-B: error: gross-mismatch: lines.csv row 2: net 50.00 + tax 10.00 = 60.00, gross is 55.00
+  WIDGET-C: error: bad-rate: lines.csv row 3: rate is above 100: 150
+  WIDGET-D: error: missing-tax: lines.csv row 4: tax is empty
