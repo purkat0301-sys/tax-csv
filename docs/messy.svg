@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="851" height="194" viewBox="0 0 851 194" role="img" aria-label="Terminal screenshot: tax-csv examples/lines.csv">
+<metadata>readme-shots 0.2.0; output-sha256=0086a708e095f58a; command=tax-csv examples/lines.csv</metadata>
+<rect width="851" height="194" rx="10" fill="#1e1e2e" stroke="#3a3a4d"/>
+<path d="M0 38 V10 a10 10 0 0 1 10 -10 H841 a10 10 0 0 1 10 10 V38 Z" fill="#2b2b3c"/>
+<circle cx="20" cy="19" r="6" fill="#ff5f56"/>
+<circle cx="40" cy="19" r="6" fill="#ffbd2e"/>
+<circle cx="60" cy="19" r="6" fill="#27c93f"/>
+<text x="425.5" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#9aa0b5">tax-csv examples/lines.csv</text>
+<text x="18" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" textLength="235.2" lengthAdjust="spacing"><tspan fill="#7ee787" font-weight="bold">$ </tspan><tspan fill="#d8dee9" font-weight="bold">tax-csv examples/lines.csv</tspan></text>
+<text x="18" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="285.6" lengthAdjust="spacing"><tspan fill="#d8dee9">4 row(s): 4 error(s), 0 warning(s)</tspan></text>
+<text x="18" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="789.6" lengthAdjust="spacing"><tspan fill="#d8dee9">  WIDGET-A: error: tax-mismatch: lines.csv row 1: net 100.00 x rate 0.2 = 20.000, tax is 18.00</tspan></text>
+<text x="18" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="814.8" lengthAdjust="spacing"><tspan fill="#d8dee9">  WIDGET-B: error: gross-mismatch: lines.csv row 2: net 50.00 + tax 10.00 = 60.00, gross is 55.00</tspan></text>
+<text x="18" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="571.2" lengthAdjust="spacing"><tspan fill="#d8dee9">  WIDGET-C: error: bad-rate: lines.csv row 3: rate is above 100: 150</tspan></text>
+<text x="18" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="512.4" lengthAdjust="spacing"><tspan fill="#d8dee9">  WIDGET-D: error: missing-tax: lines.csv row 4: tax is empty</tspan></text>
+</svg>
